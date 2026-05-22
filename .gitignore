@@ -1,0 +1,17 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Configuration and secrets
+.env
+
+# Local data & temporary session checkpoints
+checkpoint.json
+productos_wallapop.csv
